@@ -1,6 +1,3 @@
-Nyare Kernel
-============
-
 http://www.pangxie.space/docker/364
 http://www.pangxie.space/docker/353
 
