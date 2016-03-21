@@ -1,6 +1,3 @@
-AUFS
-====
-
 Vill man ha stöd för AUFS så måste en annan kernel installeras, lägg till repo
 för både "long-term" (lt) och "mainline" (ml) kernelvarianterna:
 https://git.spaceduck.org/bnied/kernel-lt-aufs
